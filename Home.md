@@ -1,1 +1,2 @@
-Welcome to the MAE221-Thermodynamics-Lab wiki!
+# MAE 221 Lab Introduction
+MAE 221 Thermodynamics Lab is an introductory lab course for all MAE sophomore students. Here you will explore basic thermodynamic concepts and analyze and interpret thermodynamic systems. 
