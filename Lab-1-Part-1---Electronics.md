@@ -1,0 +1,256 @@
+Laboratory Equipment and Basic Resistive Devices 
+Objectives: 
+	• Become familiar with lab equipment: trainer, power supply, multimeters.
+	• Understand Series and Parallel Circuits 
+	• Explore the uses of a resistor 
+	o current to voltage converter 
+	o voltage to current converter 
+	o current limiter 
+	o voltage divider 
+
+2.1 Introduction 
+
+This laboratory begins by quickly leading you through the basics of the equipment that you will be using in the electronics lab. Then, basic concepts of series and parallel circuits are reviewed before proceeding to detailed investigations of voltage dividers, data acquisition with Photons. It is assumed that you have had an introduction to basic circuit analysis (ie. you are familiar with the concepts of current, voltage, resistance, Ohm’s law, and series and parallel circuits). 
+Upon completion of this lab, you will be required to write a technical reference sheet. More information on this is given at the end of this chapter. The technical report will be due at the beginning of your next lab period. 
+
+2.2 Laboratory Activities 
+
+2.2.1 Introduction to laboratory tools and instruments. 
+
+1.	The bread Board. The Bread Board is a way to build electronic prototype circuits without soldering. You connect components by pressing the components leads into the holes. The holes are grouped in fives and run both horizontally and vertically. Some holes are electrically connected and some are separated or electrically isolated. Assemble you board as you see it in the picture. It is best to use your multimeter and pre-cut wires to explore the layout of the board. 
+
+
+
+
+
+
+2.	 Power Supply. The Power Supply is a 110 volt AC input, 3 – 15 volt DC output at 1 amp. We will be using the 3 or 5 volt setting for all of our labs. The output is two joined wires that you must strip of insolation and separate. First cut off the connector. The wire with the gray stripe is common. The wire with no stripe is +.   The plain white wire should connect to the red terminal on your Bread Board and the wire with the gray strip to the black terminal.
+
+
+
+
+3.	Wire . These are 6" long jumper wires with male connectors on both ends.
+These jumper wires can be used for pretty much everything! They work great with breadboards, Arduinos, and really any 0.1" pitch prototyping board. Each group of jumpers are connected to each other and can either be pulled apart in any quantity (from 1-20, of course) or kept whole based on you needs
+
+       
+4.	Resistor Kit. Your Resistor Kit contains all the resistors you will need to complete the labs experiments. Open your kit and lay the label printed side up on to the lid. The label now coincide with the resistors starting with 10 Ohms in the upper left. The resistors are coded with color bands. You can identify the resistance value using these bands or use your multimeter. It is always a good idea to verify the resistance value by using your multimeter.  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+5.	LEDs and Incandescent Lamps.  A light-emitting diode (LED) is a semiconductor device that emits light when an electric current is passed through it. Light is produced when the particles that carry the current (known as electrons and holes) combine together within the semiconductor material. An Incandescent lamp is a source of electric light that works by incandescence, which is the emission of light caused by heating the filament.
+
+
+
+
+
+
+
+6.	Multimeter. A Digital Multimeter is an instrument that can measure Voltage, Current and Resistance depending on the dial setting and how the leads are configured. Voltage is always measured in parallel and with respect to some other potential (in our case common). Current and resistance is measured in series. We will get into this in detail as we go through the experiments. 
+
+
+
+
+
+
+
+
+
+
+
+2.3 Basic Resistor Circuits. 
+
+We will now review some of the basic electronic circuits that most of you have had in Physics. We'll then use the tools of this chapter to supply voltages and currents to your circuits, and measure the outputs. 
+
+
+Resistor Basics: Recall that resistances in series add directly, as in Equation 2.1 and Figure 2.1, and parallel resistances add inversely, as in Equation 2.2 and Figure 2.2.
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Assembling a Circuit. The purpose of this exercise is to familiarize you with the handling of electronic components and construction of circuits on the Bread Board. Build the circuit shown in Figure 2.3 on your Bread Board, installing a 1k resistor onto the board. Set your Power Supply to 5 Volts. Rotate the dial on your Multimeter to DC 200mA. Use the Banana to Clip lead cables showen in Figure 2.3.
+
+
+
+
+
+
+Connect your power supply to the Breadboard screw terminals. The wire without the gray stripe to the red terminal and the wire with the gray stripe to the black terminal. Also, connect a red jumper wire to the red terminal. Plug the other end of the jumper wire into the breadboard to one end of the resistor. Plug a black jumper wire to the other end of the resistor. Use your clip leads to connect the multimeter.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+	The sketch on this page shows connections literally, which we hope is helpful in learning to use the equipment. However, this is not an efficient means of communication. Whenever possible, we will instead use schematic diagrams, such as the equivalent shown in Figure 2.5
+
+
+                                       
+
+
+
+
+
+
+
+ 
+A Note on Color Coding: The laboratory standard when using a unipolar power supply is Red = +, Black = - (Ground or Common). When using a bipolar power supply Red = +, Black = -, Green = Ground. We will be using a unipolar power supply. As your circuits get more complicated, try to be consistent when choosing colors for connecting different inputs and outputs. It will make debugging your circuits much easier.   
+2.4 The Functions of a Resistor
+Resistors slow the flow of electrons, and as a result they have three basic functions: 
+1) Connecting a resistor to the positive and negative terminals of a power supply will result in a unique current flowing through the resistor, given by Ohm’s law, so resistors convert voltage to current. 
+2) When current flows through a resistor there is a measurable voltage drop between the positive and negative sides so it can be used to convert current to voltage. The relationship between current and voltage is uniquely determined by Ohm’s law. As we will see, this is the basis for an essential diagnostic tool in circuit analysis. 
+3) And because resistors slow the flow of electrons, in more complicated circuits resistors limit the current through a circuit. Because of this behavior, resistors are often used to protect other components in a circuit. 
+
+
+The Resistor as a Voltage to Current Converter. If a known voltage is applied across a given resistance, this will generate a unique current. Start by calculating the expected current across the 1k resistor of Figure 2.5 (with 5V applied), using Ohm’s law:  5.11 mA
+
+
+Turn on the power supply, and set it to 5V. Read the current on the Multimeter and verify that this is approximately the same as your calculation (within 10%). If there is a large deviation, make sure you resolve this before proceeding. The current should read approximately 5 mA. 
+
+The Resistor as a Current to Voltage Converter. Replace the 1k resistor of your circuit with two resistors - a 910 Ω (900Ω resistors are rare) and a 100 Ω, as shown in Figure 2.5, and then use the multimeter to measure the voltage across each resistor. The current through the entire circuit will remain at 5mA, but there are two distinct voltages across R1 and R2 (4.5 V and 0.5 V, respectively a total of 5 volts), and both of these voltages can be used as signals to other devices. Use the measured voltages and the values of the resistors to calculate (in your notebook) the current flowing through each resistor. This should equal the total current (5mA). Most data acquisition devices (oscilloscope, computer data acquisition cards. Photon/Argon) measure only voltage, not current. When using one of these devices, this is the only way that current can be measured.  4.68V 0.46V
+
+
+
+
+
+
+
+
+
+
+
+
+The Resistor as a Current Limiter. An important function of resistors is the protection of circuit elements that can be damaged by excess current. This is because resistors limit the current though a circuit for a given voltage, as imposed by Ohm's law. A classic use of this current-limiting effect is protecting an LED (light emitting diode). Using the LED supplied in your kit, build the circuit in Figure 2.5.
+
+
+
+
+
+
+Note that an LED is a true diode, and an aspect of all diodes is they conduct in only one direction. Current flows from long lead to short, but we all inevitably forget this, so if the LED does not work, just turn it around. The Diode will not conduct until the avalanche voltage is reached. For the LED it’s 1.7 volts. After 1.7 volts, the diode has virtually no resistance. It is essentially a wire. Without the series 470 Ω resistor, the diode would quickly burn out. A typical LED needs about 20mA.  1.75V 3.4V 7.2mA
+Measure the current through the circuit. You should see about 7mA. Measure the voltage drop across D1 and R1 the same way you measured voltage drop across the resistors in the previous exercise. Refer to Figure 2.4. You should measure about 1.7 volts and 3.3 volts respectively, a total of 5 volts. The current through the entire circuit can be calculated by subtracting the D1 voltage drop from the supply voltage (voltage at the 470 Ω resistor) and using Ohms law.
+2.5 Series and Parallel Circuits.
+As series circuits have the same current through each component, parallel circuits have the same voltage drop across each parallel component. We'll motivate the purpose of the parallel circuit by first building another series circuit. 
+
+
+
+
+
+
+
+
+
+
+
+Light bulb series circuits. Build the light bulb circuit of Figure 2.6. Note the current and the bulb brightness and then, one at a time, wire in two more bulbs, as in Figure 2.7. You should have noticed that as each light bulb was added, the resistance of the circuit increases so the current must decrease, and therefore the bulbs become dimmer with each additional bulb. Also note that if one light bulb were to burn out, the circuit is broken and all of the bulbs will turn off.  20.2 mA….11.1mA….61mA
+
+
+
+
+
+
+
+
+
+
+
+
+Light bulb parallel circuits. Now wire the bulbs in parallel, as in Figure 2.8, again installing each light bulb one at a time. Notice that the addition of each bulb has no effect on the brightness of the other bulbs. Also notice that as you add each bulb, you are effectively decreasing the resistance in the circuit, and therefore increasing the sum of the currents through all of the branches. Historically, the first city electrical systems were simply lights wired in series. Thomas Edison quickly recognized this problem with series circuits, and designed the parallel circuit - an ingenious innovation for the time.
+Parallel exercise. Replace the light bulbs with three resistors of your choice (greater than 500Ω), as in Figure 2.9a, and then using Equation 2.2, determine the equivalent resistance Req, and predict the current measured by the ammeter A of Figure 2.8b. Verify that theory and practice match, and record your results in your notebook.
+
+
+
+
+
+
+
+
+
+
+2.6 Voltage Division.
+Voltage dividers. Figure 2.18 contains a voltage divider circuit. The transfer function for this circuit is:
+
+
+
+An essential assumption in the derivation of this equation (which you can, and should, easily derive) is that the output (Vo) draws no current. In reality, all loads draw some current. When designing circuits you must be aware of this current loading effect.
+A typical voltage divider is shown in Figure 2.9. Construct this circuit and measure Vo/Vi. This should agree with Equation 2.4. 
+
+
+
+
+
+
+
+
+
+
+2.7 Using Your Photon. 
+2.7.1 Construct the circuit in Figure 2.5 only this time you will use your Photon as the Power Supply and Multimeter. Connect the Photon Voltage Output Pin to the long leg of the diode. Connect the Photon ground pin to the end of the resistor. Connect the Photon AI-0 pin to the junction of the diode and resistor. Refer to Figure 2.10. Run the program called “LED Voltage vs Current Curve”. The Program steps the voltage out of the output pin .2 volts per second. AI-0 reads the voltage drop across the resistor and divides that voltage by the resistors value (in this case 470 Ω) to calculate the current in the circuit. In a series circuit, the current is the same throughout regardless of the number of components (conservation of charge). The program will plot current on the Y axis and voltage on the X axis. Now in the program change the 470 Ω resistor to a 1k resistor. Replace the 470 with a 1k in your circuit. 
+Note: Explain why the slope changes with resistor value. Would you say the diode is a linear or non-linear device. Why do we measure current in the circuit by measuring voltage drop in this way?  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+2.7.2 Construct the incandescent lamp circuit in Figure 2.11 and run the program “Lamp Voltage vs Current Curve”. This program is identical to the LED program except for the change in resistor. Compare the voltage vs current curve to the diode curve. Would you say that the lamp is a linear or non-linier device? What characteristic of the lamp is changing with an increase in voltage?  
