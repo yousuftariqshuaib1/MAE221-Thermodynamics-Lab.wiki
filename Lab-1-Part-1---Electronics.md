@@ -127,7 +127,7 @@ Connect your power supply to the Breadboard screw terminals. The wire without th
 
 
 
-	The sketch on this page shows connections literally, which we hope is helpful in learning to use the equipment. However, this is not an efficient means of communication. Whenever possible, we will instead use schematic diagrams, such as the equivalent shown in Figure 2.5
+The sketch on this page shows connections literally, which we hope is helpful in learning to use the equipment. However, this is not an efficient means of communication. Whenever possible, we will instead use schematic diagrams, such as the equivalent shown in Figure 2.5
 
 
                                        
