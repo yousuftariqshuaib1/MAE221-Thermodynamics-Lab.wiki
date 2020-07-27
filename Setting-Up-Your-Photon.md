@@ -28,6 +28,10 @@ To run our Particle Photon programs, you will need your Photon's access token. T
 ### Creating an Access Token
 
 In the case that you are not able to obtain an access token off the Particle website, you will need to use the Particle CLI tool. More information regarding this tool is found at https://docs.particle.io/tutorials/developer-tools/cli/.
-If you are running on macOS or Linux, you only need to enter the following command into the terminal to download and install the interface > `bash <( curl -sL https://particle.io/install-cli )`
+
+If you are running on macOS or Linux, you only need to enter the following command into the terminal to download and install the interface
+> `bash <( curl -sL https://particle.io/install-cli )`
+
 If you are running windows, you will need to download and run the setup installer by going to https://binaries.particle.io/cli/installer/windows/ParticleCLISetup.exe. In either case, run the installer.
+
 Once the installer installs the program into your terminal, open up a terminal. In the terminal, type the following command `particle token create --never-expires`. This will create an access token associated with your Photon and Particle account. **SAVE THIS ACCESS TOKEN**. It will be incredibly important to run all our Particle software. 
