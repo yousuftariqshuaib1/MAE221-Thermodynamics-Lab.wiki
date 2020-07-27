@@ -17,8 +17,12 @@ Another fairly easy way to claim your Photon is to claim it using the Particle I
 ### Method 3: Using Command Line
 
 The final method to claim your Photon is to set it up via Particle's command-line interface program. Information regarding this tool can be found at https://docs.particle.io/tutorials/developer-tools/cli/.
-If you are running on macOS or Linux, you only need to enter the following command into the terminal to download and install the interface > `bash <( curl -sL https://particle.io/install-cli )`
+
+If you are running on macOS or Linux, you only need to enter the following command into the terminal to download and install the interface 
+> `bash <( curl -sL https://particle.io/install-cli )`
+
 If you are running windows, you will need to download and run the setup installer by going to https://binaries.particle.io/cli/installer/windows/ParticleCLISetup.exe. In either case, run the installer.
+
 Once the installer installs the program into your terminal, open up a terminal. In the terminal, type the following command `particle setup`. This will initialize the setup installer. Follow the prompts and complete the setup. Occasionally, the setup process fails and requires you to run the `particle setup` command again.
 
 ## Getting your access token
