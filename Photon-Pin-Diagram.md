@@ -1,0 +1,1 @@
+Here is the pin diagram for the Particle Photon. NOTE: Only A3-A5 can do
