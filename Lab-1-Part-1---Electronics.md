@@ -1,21 +1,18 @@
-Laboratory Equipment and Basic Resistive Devices 
-Objectives: 
-	• Become familiar with lab equipment: trainer, power supply, multimeters.
-	• Understand Series and Parallel Circuits 
-	• Explore the uses of a resistor 
-	o current to voltage converter 
-	o voltage to current converter 
-	o current limiter 
-	o voltage divider 
+# Objectives: 
+* Become familiar with various electronics equipment.
+* Understand series and parallel circuits
+* Explore the uses of a resistor 
+* Understand the equation _V=IR_
+* Convert voltage to current using _V=IR_
+* Understand current limiting
+* Use and understand a voltage divider
 
-2.1 Introduction 
+## Introduction 
 
-This laboratory begins by quickly leading you through the basics of the equipment that you will be using in the electronics lab. Then, basic concepts of series and parallel circuits are reviewed before proceeding to detailed investigations of voltage dividers, data acquisition with Photons. It is assumed that you have had an introduction to basic circuit analysis (ie. you are familiar with the concepts of current, voltage, resistance, Ohm’s law, and series and parallel circuits). 
+This laboratory begins by quickly exploring the basics of the equipment that you will be using in the electronics lab. Then, basic concepts of series and parallel circuits are reviewed before proceeding to a detailed investigation of voltage dividers and data acquisition with Photons. It is assumed that you have had an introduction to basic circuit analysis (ie. you are familiar with the concepts of current, voltage, resistance, Ohm’s law, and series and parallel circuits). 
 Upon completion of this lab, you will be required to write a technical reference sheet. More information on this is given at the end of this chapter. The technical report will be due at the beginning of your next lab period. 
 
-2.2 Laboratory Activities 
-
-2.2.1 Introduction to laboratory tools and instruments. 
+## Laboratory Tools and Instruments
 
 1.	The bread Board. The Bread Board is a way to build electronic prototype circuits without soldering. You connect components by pressing the components leads into the holes. The holes are grouped in fives and run both horizontally and vertically. Some holes are electrically connected and some are separated or electrically isolated. Assemble you board as you see it in the picture. It is best to use your multimeter and pre-cut wires to explore the layout of the board. 
 
