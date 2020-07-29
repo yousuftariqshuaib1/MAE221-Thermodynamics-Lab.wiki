@@ -6,3 +6,8 @@
 
 ## Labs
 * [Lab 1 Part 1](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Lab-1-Part-1---Electronics)
+* [Lab 1 Part 2](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Lab-1-Part-2---Thermocouples)
+* [Lab 1 Part 3](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Lab-1-Part-3---Pressure-Transducers)
+* [Lab 1 Part 4](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Lab-1-Part-4---PVT-Diagrams-for-Ideal-Gases)
+* [Lab 2](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Lab-2---The-Hydrocar)
+* [Lab 3](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
