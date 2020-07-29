@@ -1,7 +1,7 @@
 Here is the pin diagram for the Particle Photon.
 
 <p align="center">
-  <img width="40%" height="40%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Photon%20Pinouts.png">
+  <img width="50%" height="50%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Photon%20Pinouts.png">
 </p>
 
 Things to note:
