@@ -54,3 +54,4 @@ Once the installer installs the program into your terminal, open up a terminal. 
 <p align="center">
   <img width="50%" height="50%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Capture3.PNG">
 </p>
+NOTE: Access token has been blurred out. 
