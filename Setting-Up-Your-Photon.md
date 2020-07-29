@@ -8,11 +8,18 @@ After you take your Photon out of its box, you have to claim it. The first thing
 
 ### Method 1: Using your browser
 
-The easiest way to claim your Photon is to use your computer's browser. This can be done by going to https://setup.particle.io/ and following the instructions given to you (set up for a Photon).
+The easiest way to claim your Photon is to use your computer's browser. This can be done by going to https://setup.particle.io/ and following the instructions on the page (set up for a Photon).
+<p align="center">
+  <img width="50%" height="50%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Capture.PNG">
+</p>
 
 ### Method 2: Using your phone
 
 Another fairly easy way to claim your Photon is to claim it using the Particle IoT app. This is the link for the Play Store (https://play.google.com/store/apps/details?id=io.particle.android.app&hl=en_US) and this is the link for the app store (https://apps.apple.com/us/app/particle-iot/id991459054). Once you download the app and log-in, you will need to claim your device. You should see a prompt pop up to do this, if not click the plus button to continue. Select set up a photon and follow the instructions given. 
+
+<p align="center">
+  <img width="25%" height="25%" src="https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/blob/master/Screenshot_20200729-143836.jpg?raw=true">
+</p>
 
 ### Method 3: Using Command Line
 
@@ -24,6 +31,10 @@ If you are running on macOS or Linux, you only need to enter the following comma
 If you are running windows, you will need to download and run the setup installer by going to https://binaries.particle.io/cli/installer/windows/ParticleCLISetup.exe. In either case, run the installer.
 
 Once the installer installs the program into your terminal, open up a terminal. In the terminal, type the following command `particle setup`. This will initialize the setup installer. Follow the prompts and complete the setup. Occasionally, the setup process fails and requires you to run the `particle setup` command again.
+
+<p align="center">
+  <img width="50%" height="50%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Capture2.PNG">
+</p>
 
 ## Getting your access token
 
@@ -39,3 +50,7 @@ If you are running on macOS or Linux, you only need to enter the following comma
 If you are running windows, you will need to download and run the setup installer by going to https://binaries.particle.io/cli/installer/windows/ParticleCLISetup.exe. In either case, run the installer.
 
 Once the installer installs the program into your terminal, open up a terminal. In the terminal, type the following command `particle token create --never-expires`. This will create an access token associated with your Photon and Particle account. **SAVE THIS ACCESS TOKEN**. It will be incredibly important to run all our Particle software. 
+
+<p align="center">
+  <img width="50%" height="50%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Capture3.PNG">
+</p>
