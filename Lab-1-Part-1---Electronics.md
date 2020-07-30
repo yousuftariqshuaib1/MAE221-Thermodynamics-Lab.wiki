@@ -14,7 +14,7 @@ Upon completion of this lab, you will be required to write a technical reference
 
 ## Laboratory Tools and Instruments
 
-This introduction will give you a basic understanding of all the devices you have received in kit 1 part 1.
+This introduction will give you a basic understanding of some of the devices you have received in Kit 1.
 
 ### The Breadboard
 The Bread Board is a way to build electronic prototype circuits without soldering. You connect components by pressing the components leads into the holes. The holes are grouped in fives and run both horizontally and vertically. Some holes are electrically connected and some are separated or electrically isolated. Assemble you board as you see it in the picture. It is best to use your multimeter and pre-cut wires to explore the layout of the board. 
