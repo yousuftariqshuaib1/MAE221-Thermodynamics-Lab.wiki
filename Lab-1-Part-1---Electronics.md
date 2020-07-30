@@ -7,7 +7,7 @@
 * Understand current limiting
 * Use and understand a voltage divider
 
-## Introduction 
+# Introduction 
 
 This laboratory begins by quickly exploring the basics of the equipment that you will be using in the electronics lab. Then, basic concepts of series and parallel circuits are reviewed before proceeding to a detailed investigation of voltage dividers and data acquisition with Photons. It is assumed that you have had an introduction to basic circuit analysis (ie. you are familiar with the concepts of current, voltage, resistance, Ohm’s law, and series and parallel circuits). 
 Upon completion of this lab, you will be required to write a technical reference sheet. More information on this is given at the end of this chapter. The technical report will be due at the beginning of your next lab period. 
@@ -61,7 +61,7 @@ An incandescent lamp is a source of electric light that works by incandescence, 
 </p>
 
 ### Multimeter
-A Digital Multimeter is an instrument that can measure voltage, current, and resistance depending on the dial setting and how the leads are configured. Voltage is always measured in parallel and with respect to the potential, we are measuring. Current and resistance is measured in series. We will give more detail regarding this as we go through the experiments. 
+A Digital Multimeter is an instrument that can measure voltage, current, and resistance depending on the dial setting and how the leads are configured. Voltage is always measured in parallel and with respect to the potential, we are measuring. Current and resistance are measured in series. We will give more detail regarding this as we go through the experiments. 
 
 <p align="center">
   <img width="30%" height="30%" src="
@@ -92,6 +92,9 @@ Recall that the resistors in series follow the following equation:
   <img width="50%" height="50%" src="
 https://render.githubusercontent.com/render/math?math=R_{total} = R_1 %2B R_2 %2B R_3 %2B..." alt= "Series resistor equation: Total resistance = R1 + R2 + R3 + ...">
 </p>
+<p align="center">
+  <b>Equation 1.1</b>
+</p>
 This means that resistances of each resistor add directly. However, this is different for resistors in parallel as shown below.
 
 <p align="center">
@@ -105,9 +108,14 @@ For parallel resistors, the following equation for resistance applies.
   <img width="50%" height="50%" src="
 https://render.githubusercontent.com/render/math?math=\frac{1}{R_{total}} = \frac{1}{R_1} %2B \frac{1}{R_2} %2B \frac{1}{R_3} %2B ..." alt = "Parallel resistor equation: 1/total resistance = 1/R1 + 1/R2 + 1/R3 + ...">
 </p>
+<p align="center">
+  <b>Equation 1.2</b>
+</p>
 
 ## Assembling a Circuit
-The purpose of this exercise is to familiarize you with the handling of electronic components and the construction of circuits on the breadboard. Build the circuit shown below on your breadboard, installing a 1k resistor onto the board. Plug in your Photon and insert it on your board. Connect the VIN port to the positive terminal and GND port to the negative terminal on the board using two wires. Connect one end of the resistor to the positive terminal and the other end to the negative terminal using more wires. Rotate the dial on your multimeter to DC 200mA and measure the current using the banana plug to clip wires. 
+Before preceding any further we will require you to watch these two videos ([How to Use a Breadboard](https://youtu.be/6WReFkfrUIk) and [How to Use a Multimeter](https://youtu.be/6WReFkfrUIk)) and take this quiz. This will ensure that you have a proper understanding of circuits and will not destroy any of the electronics you have been given.
+
+The purpose of this exercise is to familiarize you with the handling of electronic components and the construction of circuits on the breadboard. Build the circuit shown below on your breadboard, installing a 1kΩ resistor onto the board. Plug in your Photon and insert it on your board. Connect the VIN port to the positive terminal and GND port to the negative terminal on the board using two wires. Connect one end of the resistor to the positive terminal and the other end to the negative terminal using more wires. Rotate the dial on your multimeter to DC 200mA and measure the current using the banana plug to clip wires. 
 
 <p align="center">
   <img width="25%" height="25%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Figure%201%20setup.jpg">
@@ -117,121 +125,156 @@ The purpose of this exercise is to familiarize you with the handling of electron
 The sketch on this page shows connections literally, which we hope is helpful in learning to use the equipment. However, this is not an efficient means of communication. Whenever possible, we will instead use schematic diagrams, such as the equivalent shown below.
 
 <p align="center">
-   <img width="35%" height="35%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Figure%201%20schem.png">                                      
+   <img width="35%" height="35%" src="https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/blob/master/Lab1Part1/Figure%201%20schem.png?raw=true">                                   
+</p>
+<p align="center">
+   <b>Figure 1</b>   
 </p>
 
-A Note on Color Coding: The laboratory standard when using a unipolar power supply is Red = +, Black = - (Ground or Common). When using a bipolar power supply Red = +, Black = -, Green = Ground. We will be using a unipolar power supply. As your circuits get more complicated, try to be consistent when choosing colors for connecting different inputs and outputs. It will make debugging your circuits much easier.   
-2.4 The Functions of a Resistor
-Resistors slow the flow of electrons, and as a result they have three basic functions: 
-1) Connecting a resistor to the positive and negative terminals of a power supply will result in a unique current flowing through the resistor, given by Ohm’s law, so resistors convert voltage to current. 
-2) When current flows through a resistor there is a measurable voltage drop between the positive and negative sides so it can be used to convert current to voltage. The relationship between current and voltage is uniquely determined by Ohm’s law. As we will see, this is the basis for an essential diagnostic tool in circuit analysis. 
-3) And because resistors slow the flow of electrons, in more complicated circuits resistors limit the current through a circuit. Because of this behavior, resistors are often used to protect other components in a circuit. 
+**NOTE **on color coding: The laboratory standard when using a unipolar power supply is Red = +, Black = - (Ground or Common). When using a bipolar power supply Red = +, Black = -, Green = Ground. We will be using a unipolar power supply. As your circuits get more complicated, try to be consistent when choosing colors for connecting different inputs and outputs. It will make debugging your circuits much easier.
+
+# Measuring Parameters with a Multimeter
+
+This part of the lab will take you step by step in measuring currents, voltages, and resistances of various circuits with the use of your multimeter and several resistors.
+
+## The Functions of a Resistor
+Resistors slow the flow of electrons, and as a result, they have three basic functions: 
+1. Connecting a resistor to the positive and negative terminals of a power supply will result in a unique current flowing through the resistor, given by Ohm’s law, so resistors convert voltage into current. 
+2. When current flows through a resistor, there is a measurable voltage drop between the positive and negative sides. This voltage drop can be used to determine the current as per the relationship between current and voltage determined by Ohm’s law. As we will see, this is the basis for an essential diagnostic tool in circuit analysis. 
+3. Because resistors slow the flow of electrons, in more complicated circuits, resistors limit the current through a circuit. Because of this behavior, resistors are often used to protect other components in a circuit. 
+
+## The Resistor as a Voltage to Current Converter 
+If a known voltage is applied across a given resistance, a unique current will be generated. Start by calculating the expected current across the 1kΩ resistor of Figure 1 using Ohm’s law, the following equation.
+
+<p align="center">
+  <img width="15%" height="15%" src="
+https://render.githubusercontent.com/render/math?math=V = IR">
+</p>
+<p align="center">
+  <b>Equation 2</b>
+</p>
+
+Read the current on the multimeter and verify that this is approximately the same as your calculation (within 10%). If there is a large deviation, make sure you resolve this before proceeding. The current should read approximately 5 mA. 
 
+## The Resistor as a Current to Voltage Converter
 
-The Resistor as a Voltage to Current Converter. If a known voltage is applied across a given resistance, this will generate a unique current. Start by calculating the expected current across the 1k resistor of Figure 2.5 (with 5V applied), using Ohm’s law:  5.11 mA
+Replace the 1k resistor of your circuit with two resistors - a 910Ω (900Ω resistors are rare) and a 100Ω, as shown in Figure 2, and then use the multimeter to measure the voltage across each resistor. The current through the entire circuit will remain at 5mA, but there are two distinct voltages across R1 and R2 (~4.5 V and ~0.5 V, respectively a total of ~5 volts), and both of these voltages can be used as signals to other devices. Use the measured voltages and the values of the resistors to calculate (in your notebook) the current flowing through each resistor. This should equal the total current (5mA). Most data acquisition devices (oscilloscope, computer data acquisition cards, Photon/Argon) measure only voltage, not current. When using one of these devices, this is the only way that current can be measured.
 
+<p align="center">
+   <img width="50%" height="50%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Figure%202%20schem.png">                                   
+</p>
+<p align="center">
+   <b>Figure 2</b>   
+</p>
 
-Turn on the power supply, and set it to 5V. Read the current on the Multimeter and verify that this is approximately the same as your calculation (within 10%). If there is a large deviation, make sure you resolve this before proceeding. The current should read approximately 5 mA. 
+## The Resistor as a Current Limiter
 
-The Resistor as a Current to Voltage Converter. Replace the 1k resistor of your circuit with two resistors - a 910 Ω (900Ω resistors are rare) and a 100 Ω, as shown in Figure 2.5, and then use the multimeter to measure the voltage across each resistor. The current through the entire circuit will remain at 5mA, but there are two distinct voltages across R1 and R2 (4.5 V and 0.5 V, respectively a total of 5 volts), and both of these voltages can be used as signals to other devices. Use the measured voltages and the values of the resistors to calculate (in your notebook) the current flowing through each resistor. This should equal the total current (5mA). Most data acquisition devices (oscilloscope, computer data acquisition cards. Photon/Argon) measure only voltage, not current. When using one of these devices, this is the only way that current can be measured.  4.68V 0.46V
+An important function of resistors is the protection of circuit elements that can be damaged by excess current. This is because resistors limit the current through a circuit for a given voltage, as imposed by Ohm's law. A classic use of this current-limiting effect is protecting an LED (light-emitting diode). Using the LED supplied in your kit, build the circuit in Figure 3.
 
 
+<p align="center">
+   <img width="50%" height="50%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Figure%203%20schem.png">                                   
+</p>
+<p align="center">
+   <b>Figure 3</b>   
+</p>
 
+**NOTE**: An LED is a true diode. An aspect of all diodes is they conduct in only one direction. Current flows from long lead to short, but we all inevitably forget this, so if the LED does not work, just turn it around. The Diode will not conduct until the avalanche voltage is reached. For the LED it’s 1.7 volts. After 1.7 volts, the diode has virtually no resistance. It is essentially a wire. Without the series 470Ω resistor, the diode would quickly burn out. A typical LED needs about 20mA.
 
+Measure the current through the circuit. You should see about 7mA. Measure the voltage drop across D1 and R1 the same way you measured the voltage drop across the resistors in the previous exercise. Refer to Figure 2.4. You should measure about 1.7 volts and 3.3 volts respectively, a total of 5 volts. The current through the entire circuit can be calculated by subtracting the D1 voltage drop from the supply voltage (voltage at the 470Ω resistor) and using Ohms law.
 
+# Series and Parallel Circuits.
 
+Series circuits have the same current through each component; parallel circuits have the same voltage drop across each parallel component. We'll motivate the purpose of the parallel circuit by first building another series circuit. 
 
+## Light Bulb Series Circuits
+Build the light bulb circuit in figure 4. Note the current and the bulb brightness and then, one at a time, wire in two more bulbs, as shown in figure 5. You should have noticed that as each light bulb was added, the resistance of the circuit increases so the current must decrease, and therefore the bulbs become dimmer with each additional bulb. Also note that if one light bulb were to burn out, the circuit is broken and all of the bulbs will turn off.
 
+<p align="center">
+   <img width="50%" height="50%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Figure%204%20schem.png">                               
+</p>
+<p align="center">
+   <b>Figure 4</b> 
+</p>
+<p align="center">
+   <img width="50%" height="50%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Figure%205%20schem.png"> 
+</p>
+<p align="center">
+   <b>Figure 5</b> 
+</p>
 
+## Light Bulb Parallel Circuits
 
+Now wire the bulbs in parallel, as shown in Figure 6, again installing each light bulb one at a time. Notice that the addition of each bulb has no effect on the brightness of the other bulbs. Also notice that as you add each bulb, you are effectively decreasing the resistance in the circuit, and therefore increasing the sum of the currents through all of the branches. Historically, the first city electrical systems were simply lights wired in series. Thomas Edison quickly recognized this problem with series circuits and designed the parallel circuit - an ingenious innovation for the time.
+ 
+<p align="center">
+   <img width="50%" height="50%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Figure%206%20schem.png"> 
+</p>
+<p align="center">
+   <b>Figure 6</b> 
+</p>
 
+Replace the light bulbs with three resistors of your choice (greater than 500Ω), as shown in Figure 7, and then using Equation 1.2, determine the equivalent resistance _R<sub>eq</sub>_, and predict the current measured by the ammeter A in Figure 7. Verify the theory, practice, and record your results in your notebook.
 
-The Resistor as a Current Limiter. An important function of resistors is the protection of circuit elements that can be damaged by excess current. This is because resistors limit the current though a circuit for a given voltage, as imposed by Ohm's law. A classic use of this current-limiting effect is protecting an LED (light emitting diode). Using the LED supplied in your kit, build the circuit in Figure 2.5.
+<p align="center">
+   <img width="50%" height="50%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Figure%207%20schem.png"> 
+</p>
+<p align="center">
+   <b>Figure 7</b> 
+</p>
+<p align="center">
+   <img width="40%" height="40%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Figure%208%20schem.png"> 
+</p>
+<p align="center">
+   <b>Figure 8</b> 
+</p>
 
+## Voltage Division
+Figure 9 contains a voltage divider circuit. The transfer function for this circuit is
 
+<p align="center">
+  <img width="50%" height="50%" src="
+https://render.githubusercontent.com/render/math?math=V_{out} = \frac{R_2}{R_1 %2B R_3} \times V_{in} ">
+</p>
+<p align="center">
+  <b>Equation 3</b>
+</p>
 
+An essential assumption in the derivation of this equation (which you can, and should, easily derive) is that the output (V<sub>out</sub>) draws no current. In reality, all loads draw some current. When designing circuits you must be aware of this current loading effect.
 
+A typical voltage divider is shown in Figure 8. Construct this circuit and measure **_<sup>V<sub>out</sub></sup>&frasl;<sub>V<sub>in</sub></sub>_**. This should agree with Equation 3. 
 
+<p align="center">
+   <img width="50%" height="50%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Figure%209%20schem.png"> 
+</p>
+<p align="center">
+   <b>Figure 9</b> 
+</p>
 
-Note that an LED is a true diode, and an aspect of all diodes is they conduct in only one direction. Current flows from long lead to short, but we all inevitably forget this, so if the LED does not work, just turn it around. The Diode will not conduct until the avalanche voltage is reached. For the LED it’s 1.7 volts. After 1.7 volts, the diode has virtually no resistance. It is essentially a wire. Without the series 470 Ω resistor, the diode would quickly burn out. A typical LED needs about 20mA.  1.75V 3.4V 7.2mA
-Measure the current through the circuit. You should see about 7mA. Measure the voltage drop across D1 and R1 the same way you measured voltage drop across the resistors in the previous exercise. Refer to Figure 2.4. You should measure about 1.7 volts and 3.3 volts respectively, a total of 5 volts. The current through the entire circuit can be calculated by subtracting the D1 voltage drop from the supply voltage (voltage at the 470 Ω resistor) and using Ohms law.
-2.5 Series and Parallel Circuits.
-As series circuits have the same current through each component, parallel circuits have the same voltage drop across each parallel component. We'll motivate the purpose of the parallel circuit by first building another series circuit. 
+# Using Your Photon
 
+In this part of the lab, you will be using your Particle Photon to collect data. Please see Particle Photon tutorial for [setting up your Photon](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Setting-Up-Your-Photon), [setting up your Photon to work with MATLAB](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Setting-Up-Your-Photon-to-Work-With-MATLAB), and this [pin diagram](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Photon-Pin-Diagram) of your Photon. We also recommend that you check out how to program in [MATLAB](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/MATLAB-Photon-Coding-Tutorial) and [Particle IDE](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Photon-Programming-Tutorial). This is not required for this lab, however, will be great to learn. Additionally, you will be required to program in MATLAB in future labs.
 
+## Measuring an LED Circuit
 
+Construct the circuit shown in Figure 10 only this time you will use your Photon as your multimeter. Connect one of the analog output pins to the long leg of the diode. Connect the Photon ground pin to the end of the resistor. Connect one of the analog input pins to the junction of the diode and resistor. Run the program called “LED Voltage vs Current Curve”. The Program steps the voltage output of the output pin 0.2 volts per loop. Analog input pin reads the voltage drop across the resistor and divides that voltage by the resistor's value (in this case 470Ω) to calculate the current in the circuit. In a series circuit, the current is the same throughout regardless of the number of components (conservation of charge). The program will plot the current on the y-axis and voltage on the x-axis. Now in the program, change the 470Ω resistor to a 1kΩ resistor. Replace the 470Ω with a 1kΩ in your circuit.
 
+<p align="center">
+   <img width="50%" height="50%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Figure%2010%20schem.png"> 
+</p>
+<p align="center">
+   <b>Figure 10</b> 
+</p>
 
+**NOTE**: Explain why the slope changes with resistor value. Would you say the diode is a linear or non-linear device. Why do we measure current in the circuit by measuring voltage drop in this way?  
 
+## Measuring an Incandescent Lamp Circuit
 
+Construct the incandescent lamp circuit in Figure 11 and run the program “Lamp Voltage vs Current Curve”. This program is identical to the LED program except for the change in the resistor. Compare the voltage vs current curve to the diode curve. Would you say that the lamp is a linear or non-linear device? What characteristic of the lamp is changing with an increase in voltage? 
 
-
-
-
-Light bulb series circuits. Build the light bulb circuit of Figure 2.6. Note the current and the bulb brightness and then, one at a time, wire in two more bulbs, as in Figure 2.7. You should have noticed that as each light bulb was added, the resistance of the circuit increases so the current must decrease, and therefore the bulbs become dimmer with each additional bulb. Also note that if one light bulb were to burn out, the circuit is broken and all of the bulbs will turn off.  20.2 mA….11.1mA….61mA
-
-
-
-
-
-
-
-
-
-
-
-
-Light bulb parallel circuits. Now wire the bulbs in parallel, as in Figure 2.8, again installing each light bulb one at a time. Notice that the addition of each bulb has no effect on the brightness of the other bulbs. Also notice that as you add each bulb, you are effectively decreasing the resistance in the circuit, and therefore increasing the sum of the currents through all of the branches. Historically, the first city electrical systems were simply lights wired in series. Thomas Edison quickly recognized this problem with series circuits, and designed the parallel circuit - an ingenious innovation for the time.
-Parallel exercise. Replace the light bulbs with three resistors of your choice (greater than 500Ω), as in Figure 2.9a, and then using Equation 2.2, determine the equivalent resistance Req, and predict the current measured by the ammeter A of Figure 2.8b. Verify that theory and practice match, and record your results in your notebook.
-
-
-
-
-
-
-
-
-
-
-2.6 Voltage Division.
-Voltage dividers. Figure 2.18 contains a voltage divider circuit. The transfer function for this circuit is:
-
-
-
-An essential assumption in the derivation of this equation (which you can, and should, easily derive) is that the output (Vo) draws no current. In reality, all loads draw some current. When designing circuits you must be aware of this current loading effect.
-A typical voltage divider is shown in Figure 2.9. Construct this circuit and measure Vo/Vi. This should agree with Equation 2.4. 
-
-
-
-
-
-
-
-
-
-
-2.7 Using Your Photon. 
-2.7.1 Construct the circuit in Figure 2.5 only this time you will use your Photon as the Power Supply and Multimeter. Connect the Photon Voltage Output Pin to the long leg of the diode. Connect the Photon ground pin to the end of the resistor. Connect the Photon AI-0 pin to the junction of the diode and resistor. Refer to Figure 2.10. Run the program called “LED Voltage vs Current Curve”. The Program steps the voltage out of the output pin .2 volts per second. AI-0 reads the voltage drop across the resistor and divides that voltage by the resistors value (in this case 470 Ω) to calculate the current in the circuit. In a series circuit, the current is the same throughout regardless of the number of components (conservation of charge). The program will plot current on the Y axis and voltage on the X axis. Now in the program change the 470 Ω resistor to a 1k resistor. Replace the 470 with a 1k in your circuit. 
-Note: Explain why the slope changes with resistor value. Would you say the diode is a linear or non-linear device. Why do we measure current in the circuit by measuring voltage drop in this way?  
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-2.7.2 Construct the incandescent lamp circuit in Figure 2.11 and run the program “Lamp Voltage vs Current Curve”. This program is identical to the LED program except for the change in resistor. Compare the voltage vs current curve to the diode curve. Would you say that the lamp is a linear or non-linier device? What characteristic of the lamp is changing with an increase in voltage?  
+<p align="center">
+   <img width="50%" height="50%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Figure%2011%20schem.png"> 
+</p>
+<p align="center">
+   <b>Figure 11</b> 
+</p>
