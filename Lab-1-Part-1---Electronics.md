@@ -20,39 +20,28 @@ This introduction will give you a basic understanding of some of the devices you
 The breadboard is a way to build electronic prototype circuits without soldering. Components are connected to the breadboard by pressing in their pins or wires into the board's holes. On the board, each group of 5 holes in a row is electrically connected (i.e. row 1: column a, b, c, d, and e). Rows are electrically isolated from each other (i.e. row 1 and row 2 are isolated) and groups of 5 holes in a row are also isolated (columns a, b, c, d, and e are isolated from columns f, g, h, i, and j). It is best to use your multimeter and pre-cut wires to explore the layout of the board. 
 
 <p align="center">
-  <img width="30%" height="30%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Breadboard.jpg">
+  <img width="30%" height="30%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Breadboard.jpg" alt="Breadboard">
 </p>
 
 ### Wires and Wire Strippers
 You have been given many 6 inch wires to be used as jumper cables.
 These jumper wires can be used for pretty much everything! They work great with breadboards, Arduinos, and really any 0.1" pitch prototyping board. To make use of the wires, you will need to strip about 1cm of rubber coating from each end of the wire. This can be done using the adjustable wire stripper you have been given. Set the length to 1cm by moving the slider with "20-30 AWG" written on it. Then turn to the wire gauge setter at the end of the stripper to 20 AWG. Insert the wire into the hole at the end, clamp the yellow parts and then pull out the wire. This may be slightly difficult in the case that you have gotten 18 AWG wire, but the strippers should still work.
 
-<div class="row">
-  <div class="column">
-    <img src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Wires.jpg" alt="Wires" width="50%">
-  </div>
-  <div class="column">
-    <img src="" width="50%">
-  </div>
-</div> 
-
+<p align="center">
+  <img width="45%" height="45%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Wires.jpg" alt="Wires">
+  <img width="45%" height="45%" src="https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/blob/master/Lab1Part1/Wirestripper.jpg?raw=true" alt="Wire Stripper">
+</p>
        
-4.	Resistor Kit. Your Resistor Kit contains all the resistors you will need to complete the labs experiments. Open your kit and lay the label printed side up on to the lid. The label now coincide with the resistors starting with 10 Ohms in the upper left. The resistors are coded with color bands. You can identify the resistance value using these bands or use your multimeter. It is always a good idea to verify the resistance value by using your multimeter.  
+### Resistor Kit
+The resistor kit that you have received contains all the resistors you will need to complete this lab and future labs. Open your kit and lay the label printed side up on to the lid. The label now coincides with the resistors and their values starting with 10 Ohms in the upper left. The resistors are coded with color bands. You can identify the resistance value using these bands or by using a multimeter. It is always a good idea to verify the resistance value by using your multimeter.  
 
+<p align="center">
+  <img width="30%" height="30%" src="
+https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/resistor_color_codes_chart.png" alt="Resistor">
+</p>
 
-
-
-
-
-
-
-
-
-
-
-
-
-5.	LEDs and Incandescent Lamps.  A light-emitting diode (LED) is a semiconductor device that emits light when an electric current is passed through it. Light is produced when the particles that carry the current (known as electrons and holes) combine together within the semiconductor material. An Incandescent lamp is a source of electric light that works by incandescence, which is the emission of light caused by heating the filament.
+### LEDs and Incandescent Lamps
+A light-emitting diode (LED) is a semiconductor device that emits light when an electric current is passed through it. Light is produced when the particles that carry the current (known as electrons and holes) combine together within the semiconductor material. An Incandescent lamp is a source of electric light that works by incandescence, which is the emission of light caused by heating the filament.
 
 
 
