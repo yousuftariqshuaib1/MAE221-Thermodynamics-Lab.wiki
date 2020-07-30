@@ -31,107 +31,95 @@ These jumper wires can be used for pretty much everything! They work great with 
   <img width="45%" height="45%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Wires.jpg" alt="Wires">
   <img width="45%" height="45%" src="https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/blob/master/Lab1Part1/Wirestripper.jpg?raw=true" alt="Wire Stripper">
 </p>
-       
-### Resistor Kit
-The resistor kit that you have received contains all the resistors you will need to complete this lab and future labs. Open your kit and lay the label printed side up on to the lid. The label now coincides with the resistors and their values starting with 10 Ohms in the upper left. The resistors are coded with color bands. You can identify the resistance value using these bands or by using a multimeter. It is always a good idea to verify the resistance value by using your multimeter.  
+
+### Banana Plug to Clip Lead and Clip to Clip Leads
+
+In addition to some basic wires, you were also given a positive and negative banana plug to clip leads and clip to clip leads. You can utilize the banana to clip leads by plugging the banana plug into your multimeter (replacing the probes) and clipping the clip ends to parts of a circuit you wish to measure. You can also use the clip to clip leads to connect parts of a circuit together.
 
 <p align="center">
-  <img width="30%" height="30%" src="
+  <img width="45%" height="45%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Banana%20clips.jpg" alt="Wires">
+  <img width="29%" height="29%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/clip%20to%20clip.jpg" alt="Wire Stripper">
+</p>
+   
+### Resistor Kit
+Resistors are electrical components that add electrical resistance to a circuit. Their concept is fairly simple, a resistive substance with a specific resistance is covered with an insulating material such as ceramic. Varying the resistive substance creates resistors of different resistances. 
+The resistor kit that you have received contains all the resistors you will need to complete this lab and future labs. Open your kit and lay the label printed side up on to the lid. The label now coincides with the resistors and their values starting with 10 Ohms in the upper left. The resistors are coded with color bands. You can identify the resistance value using these bands or by using a multimeter. It is always a good idea to verify the resistance value by using your multimeter.
+
+<p align="center">
+  <img width="50%" height="50%" src="
 https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/resistor_color_codes_chart.png" alt="Resistor">
 </p>
 
 ### LEDs and Incandescent Lamps
-A light-emitting diode (LED) is a semiconductor device that emits light when an electric current is passed through it. Light is produced when the particles that carry the current (known as electrons and holes) combine together within the semiconductor material. An Incandescent lamp is a source of electric light that works by incandescence, which is the emission of light caused by heating the filament.
+A light-emitting diode (LED) is a semiconductor device that emits light when an electric current is passed through it. Light is produced when the particles that carry the current (known as electrons and holes) combine together within the semiconductor material. An LED is also a type of diode meaning that current can only flow in one direction. This is accomplished by using a combination of "doped" semiconductors to allow current to flow in only one direction. On the LED, the longer wire is the positive terminal and the shorter wire is the negative terminal.
 
+An incandescent lamp is a source of electric light that works by incandescence, which is the emission of light caused by heating the filament. Most incandescent lamps work by filling a glass container with an inert gas such as argon and running a current across a tungsten filament. The tungsten filament then heats up to ~4600°F (2550°C) causing it to emit light. As one can tell, this way of producing light is highly inefficient as much of the energy is converted into heat.
 
+<p align="center">
+  <img width="25%" height="25%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/LED.jpg" alt="LED">
+  <img width="25%" height="25%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Lamp.jpg" alt="Wire Stripper">
+</p>
 
+### Multimeter
+A Digital Multimeter is an instrument that can measure voltage, current, and resistance depending on the dial setting and how the leads are configured. Voltage is always measured in parallel and with respect to the potential, we are measuring. Current and resistance is measured in series. We will give more detail regarding this as we go through the experiments. 
 
+<p align="center">
+  <img width="30%" height="30%" src="
+https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Multimeter.jpg" alt="Resistor">
+</p>
 
+### The Particle Photon
 
+The Particle Photon that we have included in your kit is a powerful tool similar to an Arduino that can measure inputs and output signals. This allows the building of complicated circuits that can be used for a wide array of applications such as robotics, control systems, etc. This tool differs from the Arduino by allowing cloud-based functionalities such as remote-controlled variables, inputs, etc. For the purpose of this lab, we will only be reading and writing voltages to measure things such as the current and voltage at specific parts of a circuit. We will also, for the most part, be ignoring several of the cloud-based functionalities for the sake of simplicity, time, and efficiency. We will discuss the Photon more later on, however, we encourage you to explore this powerful device further.
 
-6.	Multimeter. A Digital Multimeter is an instrument that can measure Voltage, Current and Resistance depending on the dial setting and how the leads are configured. Voltage is always measured in parallel and with respect to some other potential (in our case common). Current and resistance is measured in series. We will get into this in detail as we go through the experiments. 
+<p align="center">
+  <img width="75%" height="75%" src="
+https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Photon.jpg" alt="Resistor">
+</p>
 
+## Basic Resistor Circuits
 
+We will now review some of the basic electronic circuits that most of you have had in Physics. We'll then use the tools of this chapter to supply voltages and currents to your circuits and measure the outputs. Below shows how multiple resistors in series behave.
 
+<p align="center">
+  <img width="75%" height="75%" src="
+https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/series%20resistors.PNG" alt = "Resistors in parallel">
+</p>
 
+Recall that the resistors in series follow the following equation:
 
+<p align="center">
+  <img width="50%" height="50%" src="
+https://render.githubusercontent.com/render/math?math=R_{total} = R_1 %2B R_2 %2B R_3 %2B..." alt= "Series resistor equation: Total resistance = R1 + R2 + R3 + ...">
+</p>
+This means that resistances of each resistor add directly. However, this is different for resistors in parallel as shown below.
 
+<p align="center">
+  <img width="75%" height="75%" src="
+https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/resistors%20parallel.PNG" alt = "resistors in parallel">
+</p>
 
+For parallel resistors, the following equation for resistance applies.
 
+<p align="center">
+  <img width="50%" height="50%" src="
+https://render.githubusercontent.com/render/math?math=\frac{1}{R_{total}} = \frac{1}{R_1} %2B \frac{1}{R_2} %2B \frac{1}{R_3} %2B ..." alt = "Parallel resistor equation: 1/total resistance = 1/R1 + 1/R2 + 1/R3 + ...">
+</p>
 
+## Assembling a Circuit
+The purpose of this exercise is to familiarize you with the handling of electronic components and the construction of circuits on the breadboard. Build the circuit shown below on your breadboard, installing a 1k resistor onto the board. Plug in your Photon and insert it on your board. Connect the VIN port to the positive terminal and GND port to the negative terminal on the board using two wires. Connect one end of the resistor to the positive terminal and the other end to the negative terminal using more wires. Rotate the dial on your multimeter to DC 200mA and measure the current using the banana plug to clip wires. 
 
+<p align="center">
+  <img width="25%" height="25%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Figure%201%20setup.jpg">
+  <img width="30%" height="30%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Figure%201%20BB.png">
+</p>
 
-2.3 Basic Resistor Circuits. 
+The sketch on this page shows connections literally, which we hope is helpful in learning to use the equipment. However, this is not an efficient means of communication. Whenever possible, we will instead use schematic diagrams, such as the equivalent shown below.
 
-We will now review some of the basic electronic circuits that most of you have had in Physics. We'll then use the tools of this chapter to supply voltages and currents to your circuits, and measure the outputs. 
+<p align="center">
+   <img width="35%" height="35%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part1/Figure%201%20schem.png">                                      
+</p>
 
-
-Resistor Basics: Recall that resistances in series add directly, as in Equation 2.1 and Figure 2.1, and parallel resistances add inversely, as in Equation 2.2 and Figure 2.2.
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Assembling a Circuit. The purpose of this exercise is to familiarize you with the handling of electronic components and construction of circuits on the Bread Board. Build the circuit shown in Figure 2.3 on your Bread Board, installing a 1k resistor onto the board. Set your Power Supply to 5 Volts. Rotate the dial on your Multimeter to DC 200mA. Use the Banana to Clip lead cables showen in Figure 2.3.
-
-
-
-
-
-
-Connect your power supply to the Breadboard screw terminals. The wire without the gray stripe to the red terminal and the wire with the gray stripe to the black terminal. Also, connect a red jumper wire to the red terminal. Plug the other end of the jumper wire into the breadboard to one end of the resistor. Plug a black jumper wire to the other end of the resistor. Use your clip leads to connect the multimeter.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-The sketch on this page shows connections literally, which we hope is helpful in learning to use the equipment. However, this is not an efficient means of communication. Whenever possible, we will instead use schematic diagrams, such as the equivalent shown in Figure 2.5
-
-
-                                       
-
-
-
-
-
-
-
- 
 A Note on Color Coding: The laboratory standard when using a unipolar power supply is Red = +, Black = - (Ground or Common). When using a bipolar power supply Red = +, Black = -, Green = Ground. We will be using a unipolar power supply. As your circuits get more complicated, try to be consistent when choosing colors for connecting different inputs and outputs. It will make debugging your circuits much easier.   
 2.4 The Functions of a Resistor
 Resistors slow the flow of electrons, and as a result they have three basic functions: 
