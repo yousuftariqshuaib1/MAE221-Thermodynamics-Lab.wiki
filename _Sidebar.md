@@ -17,3 +17,4 @@
 ## Codes
 * [setup_photon.cpp](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/setup_photon.cpp)
 * [Photon.m](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Photon.m)
+* [IP_Photon.m](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/IP_Photon.m)
