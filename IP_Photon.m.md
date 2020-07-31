@@ -1,3 +1,4 @@
+```
 classdef IP_Photon < handle
     %Photon defines a class for Particle photon objects.
     %   Instantiate Particle photon objects as obj = Photon(name,
@@ -307,3 +308,4 @@ classdef IP_Photon < handle
         end
     end
 end
+```
