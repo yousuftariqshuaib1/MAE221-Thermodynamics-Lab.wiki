@@ -13,6 +13,6 @@ Now go to 'Code' (the two angled brackets icon). You will now see a list of samp
 
 ## Flashing MATLAB Integration Code
 
-Now that you have verified that your Photon is properly connected to the internet, it's time to flash our MATLAB integration code. To do this, click 'Create New App' in the Code tab. Then go to this [link](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/setup_photon.cpp)and copy and paste the program into the Particle IDE. Give the app a title click the Save icon in the top left. After that, click the Flash icon. Your Photon's status LED will begin flashing various colors and eventually begin to breathe cyan again. If this does not happen, please consult your Lab AI.
+Now that you have verified that your Photon is properly connected to the internet, it's time to flash our MATLAB integration code. To do this, click 'Create New App' in the Code tab. Then go to this [link](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/setup_photon.cpp) and copy and paste the program into the Particle IDE. Give the app a title click the Save icon in the top left. After that, click the Flash icon. Your Photon's status LED will begin flashing various colors and eventually begin to breathe cyan again. If this does not happen, please consult your Lab AI.
 
 ## Using MATLAB
