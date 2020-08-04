@@ -4,10 +4,10 @@
     the particle company
 %}
 %Enter your photon name%
-name = 'MAE221';
+name = 'PHOTON_NAME';
 %Enter the unique access token for your photon%
-atoken = 'fb86a1f5c9c579fc79a779dcc1017aad9ba8e06b';
-port = 'COM9';
+atoken = 'ACCESS_TOKEN';
+port = 'SERIAL_PORT';
 
 %%
 % helpful var set
