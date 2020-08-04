@@ -1,7 +1,7 @@
 ## Constructor
 
 ```python
-Photon(String name, String access_token, String port)
+g = Photon(String name, String access_token, String port)
 ```
 
 _Arguments_
@@ -19,7 +19,7 @@ _Returns_
 ### analogRead
 
 ```python
-analogRead(String pin)
+output = g.analogRead(String pin)
 ```
 
 Sample the voltage of an analog pin.
@@ -37,7 +37,7 @@ _Returns_
 ### analogWrite
 
 ```python
-analogWrite(String pin, Int Value)
+g.analogWrite(String pin, Int Value)
 ```
 
 Writes a voltage value to an analog pin.
@@ -53,7 +53,7 @@ _Returns_
 ***
 ### connect
 ```python
-connect()
+g.connect()
 ```
 
 Connects Photon to cloud and Wi-Fi if disconnected.
@@ -67,7 +67,7 @@ _Returns_
 ### digitalRead
 
 ```python
-digitalRead(String pin)
+output = g.digitalRead(String pin)
 ```
 
 Sample the bit value of a digital pin.
@@ -83,7 +83,7 @@ _Returns_
 ### digitalWrite
 
 ```python
-digitalWrite(String pin, Int Value)
+g.digitalWrite(String pin, Int Value)
 ```
 
 Writes a bit value to a digital pin.
@@ -102,7 +102,7 @@ _Returns_
 ### disconnect
 
 ```python
-disconnect()
+g.disconnect()
 ```
 
 Disconnects the Photon from the Cloud and Wi-Fi if connected.
@@ -117,7 +117,7 @@ _Returns_
 ### getPin
 
 ```python
-getPin(String pin)
+intValue = g.getPin(String pin)
 ```
 
 Converts the name of the string to the integer value associated with that pin.
@@ -133,7 +133,7 @@ Returns
 ### getPinMode
 
 ```python
-getPinMode(String pin)
+mode = g.getPinMode(String pin)
 ```
 
 Prints whether a pin is an input or output pin
@@ -150,7 +150,7 @@ _Returns_
 ### isConnected
 
 ```python
-isConnected()
+connection = g.isConnected()
 ```
 
 Tells whether the Photon is connected to the internet or not.
@@ -167,7 +167,7 @@ _Returns_
 ### setInput
 
 ```python
-setInput(String pin)
+g.setInput(String pin)
 ```
 
 Designates a pin to be an input pin
@@ -183,7 +183,7 @@ _Returns_
 ### setOutput
 
 ```python
-setOutput(String pin)
+g.setOutput(String pin)
 ```
 
 Designates a pin to be an output pin
