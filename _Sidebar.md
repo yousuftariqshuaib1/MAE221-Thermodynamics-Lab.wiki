@@ -13,7 +13,7 @@
 * [Lab 2 - The Hydrocar](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Lab-2---The-Hydrocar)
 * [Lab 3 - Project Kit: Thermal Challenge](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Lab-3---Project-Kit:-Thermal-Challenge)
 
-## Codes
+## Programs
 * [setup_photon.cpp](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/setup_photon.cpp)
 * [Photon.m](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/Photon.m)
 * [IP_Photon.m](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/IP_Photon.m)
