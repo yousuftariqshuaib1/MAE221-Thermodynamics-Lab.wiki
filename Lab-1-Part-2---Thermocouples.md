@@ -65,8 +65,23 @@ This situation can be remedied in one of two ways. An electronic compensator can
 You have been given a 4ft length of thermocouple wire. Remove about 2 inches of the brown insulation from both ends of the wire. Inside you will see a red and blue wire. Remove about ½ inch of insulation from each wire on one side and twist the bare wire together as tightly as you can. Do the same to the other side.  The twisted ends will be your active junction and CJC junction. 
 Remove about 3 inches of the brown insulation around the center of the wire. Cut the blue wire in half and stripe about ¼ inch of the insulation from both sides. This is the thermoelectric output from the wire. Refer to Figure 3.1.
 Immerse one of the twisted junctions in a cup of ice water. This is your CJC. This junction generates 0 volts at 0 Deg C. For now leave your active junction sitting on the table. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 3.4 Testing the Thermocouple Circuit
-Construct the circuit in figure 3.3. Use your clip to clip patch cables the connect one blue wire to pin 2 and the other blue wire to pin 3. Important: Polarity matters so the blue wire coming from the ice bath (CJC) connects to pin 2. The blue wire coming from the active junction connects to pin 3.
+Construct the circuit in figure 3.3. Refer to Figure 3.4 to identify the pins and their function. Important: On the chip you will see a dot in one corner. The pin closest to the dot is pin 1.  Use your clip to clip patch cables to connect one blue wire to pin 2 and the other blue wire to pin 3. Important: Polarity matters so the blue wire coming from the ice bath (CJC) connects to pin 2. The blue wire coming from the active junction connects to pin 3.
 Connect your multimeter red clip lead to pin 6 and black to ground from your power supply.
 You should read about .13 volts depending on the temperature of the room.
 Now immerse the active junction in the ice water along with the CJC. You should read about zero volts.
