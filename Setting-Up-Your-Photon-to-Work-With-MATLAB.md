@@ -39,4 +39,4 @@ To get you familiar with some of the Photon-MATLAB integration commands, you wil
 
 Hit the run command. This will run the tinker.m command and allow you to manipulate the Photon using MATLAB's command line. The commands/functions you will use for this are found [here](https://github.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/wiki/MATLAB-Photon-Coding-Tutorial).
 
-**NOTE**: When you will be building programs in the future for the Photon, you will need to include the name, atoken, and port variables. You will also need to create a Photon object using this line of code `g = Photon(name, atoken, port);'. You can then use the commands/functions for the Photon-MATLAB integration by accessing the Photon object (ex. `g.analogRead(A2)`).
+**NOTE**: When you will be building programs in the future for the Photon, you will need to include the name, atoken, and port variables. You will also need to create a Photon object using this line of code `g = Photon(name, atoken, port);`. You can then use the commands/functions for the Photon-MATLAB integration by accessing the Photon object (ex. `g.analogRead(A2)`).
