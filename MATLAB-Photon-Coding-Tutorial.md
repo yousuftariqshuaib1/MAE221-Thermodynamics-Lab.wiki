@@ -1,11 +1,12 @@
 Constructor
 
+```python
 Photon(String name, String access_token)
+```
 
 Arguments
-
-    String name - Photon ID or Photon name. Requires setup of Particle Photon
-    String access_token - Authorization token retrieved from build.particle.io
+* `String name` - Photon ID or Photon name retrieved from Photon setup.
+* `String access_token` - Authorization token retrieved from Particle CLI.
 
 Returns
 
