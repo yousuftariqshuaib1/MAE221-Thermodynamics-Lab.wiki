@@ -65,7 +65,9 @@ Exhale into the tube to measure your maximum expiratory pressure (MEP). Inhale t
 https://render.githubusercontent.com/render/math?math=P_{app} = P_{min} %2B \frac{P_{max} - P_{min}}{0.8} \times (\frac{V_{out}}{V^{%2B}} - 0.1)">
 </p>
 <p align="center">
-  
+  <b>Equation 2</b>
+  <br>
+  <i>P<sub>max</sub></i> = +6894.76 Pa; <i>P<sub>min</sub></i> = -6894.76 Pa; <i>V<sup>+</sub></i> = 4.8V; <i>V<sub>out</sub></i> = sensor output voltage; <br> <i>P<sub>app</sub></i> = pressure difference detected
 </p>
 
 ## Use your Photon to Measure Pressure
