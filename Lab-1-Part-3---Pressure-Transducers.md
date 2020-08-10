@@ -38,19 +38,16 @@ https://render.githubusercontent.com/render/math?math=P_{d} = \rho g h">
 
 ## Setting up a Pressure Sensor
 
-For the purposes of this lab, we are using a Honeywell SSCDRRN001PDAA5 pressure sensor. The name tells us a lot about the type of pressure sensor we are using. SSC means that the pressure sensor is standard accuracy, compensated/amplified. The D tells us that it is a dual inline pin sensor. The RR tells us it has two radial barbed ports on the same side. The N tells us that it only operates using dry gases (meaning you should probably not get any water into the sensor). The 001PD tells us that the differential pressure range for the sensor is ±1 psi (±6894.76 Pa). The AA tells us that it outputs an analog signal using a specific transfer function. The 5 tells us that it works with 5V. For the purposes of this experiment, it's also good to know that the accuracy of this sensor is ±0.25%.
+For the purposes of this lab, we are using a Honeywell SSCSNBN005PDAC5 pressure sensor. The name tells us a lot about the type of pressure sensor we are using. SSC means that the pressure sensor is standard accuracy, compensated/amplified. The S tells us that it is a single inline pin sensor. The NB tells us that it is a specific type of sensor with two ports. The N tells us that it only operates using dry gases (meaning you should probably not get any water into the sensor). The 005PD tells us that the differential pressure range for the sensor is ±5 psi (±34473.8 Pa). The AC tells us that it outputs an analog signal using a specific transfer function. The 5 tells us that it works with 5V. For the purposes of this experiment, it's also good to know that the accuracy of this sensor is ±2%.
 
 Insert the pressure sensor into the breadboard. Wire it up according to Figure 2.
 Connect the tubing provided to the top port. 
 
-**NOTE**: This is a differential (+/- 5psi) sensor meaning it compares one port to the other. If both ports are at the same pressure the output voltage should be nominally half the supply voltage (in this case 5 volts). + 5psi = 5 volts and – 5psi = 0 volts.
+**NOTE**: This is a differential (± 5psi) sensor meaning it compares one port to the other. If both ports are at the same pressure the output voltage should be nominally half the supply voltage (in this case 5 volts). + 5psi = 5 volts and – 5psi = 0 volts.
 
 <p align="center">
-   <img width="100%" height="100%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part3/pressure%20sensor.PNG"> 
-</p>
-
-<p align="center">
-   <img width="100%" height="100%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part3/pin%20table.PNG"> 
+    <img width="100%" height="100%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part3/new%20pressure%20sensor.PNG"> 
+   <img width="100%" height="100%" src="https://raw.githubusercontent.com/yousuftariqshuaib1/MAE221-Thermodynamics-Lab/master/Lab1Part3/pin%20layout%20table.PNG"> 
 </p>
 <p align="center">
    <b>Figure 2</b> 
@@ -67,7 +64,7 @@ https://render.githubusercontent.com/render/math?math=P_{app} = P_{min} %2B \fra
 <p align="center">
   <b>Equation 2</b>
   <br>
-  <i>P<sub>max</sub></i> = +6894.76 Pa; <i>P<sub>min</sub></i> = -6894.76 Pa; <i>V<sup>+</sub></i> = 4.8V; <i>V<sub>out</sub></i> = sensor output voltage; <br> <i>P<sub>app</sub></i> = pressure difference detected
+  <i>P<sub>max</sub></i> = +34473.8 Pa; <i>P<sub>min</sub></i> = -34473.8 Pa; <i>V<sup>+</sub></i> = 4.8V; <i>V<sub>out</sub></i> = sensor output voltage; <br> <i>P<sub>app</sub></i> = pressure difference detected
 </p>
 
 ## Use your Photon to Measure Pressure
